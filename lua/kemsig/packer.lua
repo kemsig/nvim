@@ -12,20 +12,21 @@ return require('packer').startup(function(use)
 	  requires = { {'nvim-lua/plenary.nvim'} }
   }
   -- insert colorscheme here
+  use { "catppuccin/nvim", as = "catppuccin" }
+
   use {
       "AlphaTechnolog/pywal.nvim",
       as = "pywal"
   }
 
   use ('nvim-treesitter/nvim-treesitter', {run = ':TSUpdate'}) 
-  use ('nvim-treesitter/playground') 
   use ('theprimeagen/harpoon') 
   use ('mbbill/undotree') 
   use ('tpope/vim-fugitive')
 
   use {
 	  'VonHeikemen/lsp-zero.nvim',
-	  branch = 'v1.x',
+	  branch = 'v4.x',
 	  requires = {
 		  -- LSP Support
 		  {'neovim/nvim-lspconfig'},
